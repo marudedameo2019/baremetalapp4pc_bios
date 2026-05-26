@@ -1,0 +1,2 @@
+# baremetalapp4pc_bios
+PC用ベアメタルアプリBIOS版
